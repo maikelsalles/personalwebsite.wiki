@@ -1,0 +1,2 @@
+## may 17, 2023
+Today I fixed some implementations on my next app such as the font end meta API. I'm trying to keep the board updated and documented adequately for further checking and presentation of my management skills.
